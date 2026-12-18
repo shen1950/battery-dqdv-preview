@@ -1,0 +1,18 @@
+{
+  "schema": "battery-dqdv.result.v1",
+  "tool": {
+    "name": "battery-dqdv",
+    "version": "1.0.0"
+  },
+  "inputs": {
+    "files": [],
+    "columns": {},
+    "options": {
+      "curve": "embed"
+    }
+  },
+  "warnings": [
+    "该文件缺少 cycles 数组"
+  ],
+  "disclaimer": "缺少 cycles 字段的降级样例。"
+}

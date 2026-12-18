@@ -1,0 +1,364 @@
+{
+  "schema": "battery-dqdv.result.v1",
+  "tool": {
+    "name": "battery-dqdv",
+    "version": "1.0.0"
+  },
+  "inputs": {
+    "files": [
+      {
+        "file": "example_cycle.csv",
+        "columns": {
+          "time": "time_s",
+          "voltage": "voltage_v",
+          "current": "current_a",
+          "cycle": "cycle",
+          "capacity": null,
+          "mode": "mode"
+        },
+        "has_current": true,
+        "has_capacity": false,
+        "capacity_source": "current",
+        "skipped_rows": 0,
+        "cycle_count": 2
+      }
+    ],
+    "columns": {
+      "time": "time_s",
+      "voltage": "voltage_v",
+      "current": "current_a",
+      "cycle": "cycle",
+      "capacity": null,
+      "mode": "mode"
+    },
+    "options": {
+      "time_unit": "s",
+      "capacity_unit": "auto",
+      "capacity_source": "auto",
+      "positive": "charge",
+      "current_deadband_a": 1e-06,
+      "smooth_window": 5,
+      "dv": 0.01,
+      "peak_min_height": 0.0,
+      "peak_min_prominence": null,
+      "peak_min_distance_v": 0.0,
+      "match_tolerance_v": 0.05,
+      "curve": "none"
+    }
+  },
+  "units": {
+    "time": "s",
+    "voltage": "V",
+    "current": "A",
+    "capacity": "Ah",
+    "energy": "Wh",
+    "efficiency": "1",
+    "dqdv": "Ah/V",
+    "peak_height": "Ah/V",
+    "prominence": "Ah/V",
+    "fwhm": "V",
+    "capacity_slope": "Ah/cycle",
+    "capacity_slope_pct": "%/cycle",
+    "peak_slope": "V/cycle",
+    "peak_height_slope": "(Ah/V)/cycle",
+    "capacity_retention": "%"
+  },
+  "cycles": [
+    {
+      "id": "example_cycle.csv#1",
+      "source": "example_cycle.csv",
+      "cycle": "1",
+      "order_index": 0,
+      "charge": {
+        "capacity_ah": 1.554491,
+        "energy_wh": 5.596167,
+        "n_points": 161,
+        "n_runs": 1,
+        "voltage_min": 3.0,
+        "voltage_max": 4.2
+      },
+      "discharge": {
+        "capacity_ah": 1.554491,
+        "energy_wh": 5.596167,
+        "n_points": 161,
+        "n_runs": 1,
+        "voltage_min": 3.0,
+        "voltage_max": 4.2
+      },
+      "coulombic_efficiency": 1.0,
+      "energy_efficiency": 1.0,
+      "dqdv": {
+        "charge": {
+          "status": "ok",
+          "peaks": [
+            {
+              "v": 3.603912,
+              "height": 4.897789,
+              "prominence": 3.897792,
+              "fwhm_v": 0.101402,
+              "index": 59
+            }
+          ],
+          "curve": null,
+          "stats": {
+            "n_points": 161,
+            "n_runs": 1,
+            "n_curve_points": 119,
+            "n_negative_dqdv": 0,
+            "voltage_min": 3.0,
+            "voltage_max": 4.2,
+            "capacity_ah": 1.554491,
+            "energy_wh": 5.596167,
+            "peak_min_prominence_used": 0.077956,
+            "peak_min_prominence_mode": "auto"
+          }
+        },
+        "discharge": {
+          "status": "ok",
+          "peaks": [
+            {
+              "v": 3.603912,
+              "height": 4.897789,
+              "prominence": 3.897792,
+              "fwhm_v": 0.101402,
+              "index": 59
+            }
+          ],
+          "curve": null,
+          "stats": {
+            "n_points": 161,
+            "n_runs": 1,
+            "n_curve_points": 119,
+            "n_negative_dqdv": 0,
+            "voltage_min": 3.0,
+            "voltage_max": 4.2,
+            "capacity_ah": 1.554491,
+            "energy_wh": 5.596167,
+            "peak_min_prominence_used": 0.077956,
+            "peak_min_prominence_mode": "auto"
+          }
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "example_cycle.csv#2",
+      "source": "example_cycle.csv",
+      "cycle": "2",
+      "order_index": 1,
+      "charge": {
+        "capacity_ah": 1.530491,
+        "energy_wh": 5.502677,
+        "n_points": 161,
+        "n_runs": 1,
+        "voltage_min": 3.0,
+        "voltage_max": 4.2
+      },
+      "discharge": {
+        "capacity_ah": 1.530491,
+        "energy_wh": 5.502677,
+        "n_points": 161,
+        "n_runs": 1,
+        "voltage_min": 3.0,
+        "voltage_max": 4.2
+      },
+      "coulombic_efficiency": 1.0,
+      "energy_efficiency": 1.0,
+      "dqdv": {
+        "charge": {
+          "status": "ok",
+          "peaks": [
+            {
+              "v": 3.583961,
+              "height": 4.878928,
+              "prominence": 3.89893,
+              "fwhm_v": 0.100638,
+              "index": 57
+            }
+          ],
+          "curve": null,
+          "stats": {
+            "n_points": 161,
+            "n_runs": 1,
+            "n_curve_points": 119,
+            "n_negative_dqdv": 0,
+            "voltage_min": 3.0,
+            "voltage_max": 4.2,
+            "capacity_ah": 1.530491,
+            "energy_wh": 5.502677,
+            "peak_min_prominence_used": 0.077979,
+            "peak_min_prominence_mode": "auto"
+          }
+        },
+        "discharge": {
+          "status": "ok",
+          "peaks": [
+            {
+              "v": 3.583961,
+              "height": 4.878928,
+              "prominence": 3.89893,
+              "fwhm_v": 0.100638,
+              "index": 57
+            }
+          ],
+          "curve": null,
+          "stats": {
+            "n_points": 161,
+            "n_runs": 1,
+            "n_curve_points": 119,
+            "n_negative_dqdv": 0,
+            "voltage_min": 3.0,
+            "voltage_max": 4.2,
+            "capacity_ah": 1.530491,
+            "energy_wh": 5.502677,
+            "peak_min_prominence_used": 0.077979,
+            "peak_min_prominence_mode": "auto"
+          }
+        }
+      },
+      "warnings": []
+    }
+  ],
+  "aging_summary": {
+    "cycle_count": 2,
+    "cycle_ids": [
+      "example_cycle.csv#1",
+      "example_cycle.csv#2"
+    ],
+    "capacity": {
+      "charge_ah": [
+        1.554491,
+        1.530491
+      ],
+      "discharge_ah": [
+        1.554491,
+        1.530491
+      ],
+      "coulombic_efficiency": [
+        1.0,
+        1.0
+      ],
+      "energy_efficiency": [
+        1.0,
+        1.0
+      ],
+      "charge_capacity_slope_ah_per_cycle": -0.024,
+      "discharge_capacity_slope_ah_per_cycle": -0.024,
+      "discharge_capacity_slope_pct_per_cycle": -1.543914,
+      "coulombic_efficiency_slope_per_cycle": 0.0,
+      "capacity_retention_pct": 98.456086
+    },
+    "peak_drift": {
+      "charge": {
+        "dominant": {
+          "points": [
+            {
+              "order_index": 0,
+              "cycle_id": "example_cycle.csv#1",
+              "cycle": "1",
+              "v": 3.603912,
+              "height": 4.897789
+            },
+            {
+              "order_index": 1,
+              "cycle_id": "example_cycle.csv#2",
+              "cycle": "2",
+              "v": 3.583961,
+              "height": 4.878928
+            }
+          ],
+          "drift_v": -0.019951,
+          "slope_v_per_cycle": -0.019951,
+          "slope_height_per_cycle": -0.018861
+        },
+        "tracks": [
+          {
+            "ref_v": 3.603912,
+            "matched_cycles": 2,
+            "points": [
+              {
+                "order_index": 0,
+                "cycle_id": "example_cycle.csv#1",
+                "cycle": "1",
+                "v": 3.603912,
+                "height": 4.897789
+              },
+              {
+                "order_index": 1,
+                "cycle_id": "example_cycle.csv#2",
+                "cycle": "2",
+                "v": 3.583961,
+                "height": 4.878928
+              }
+            ],
+            "drift_v": -0.019951,
+            "slope_v_per_cycle": -0.019951,
+            "slope_height_per_cycle": -0.018861
+          }
+        ]
+      },
+      "discharge": {
+        "dominant": {
+          "points": [
+            {
+              "order_index": 0,
+              "cycle_id": "example_cycle.csv#1",
+              "cycle": "1",
+              "v": 3.603912,
+              "height": 4.897789
+            },
+            {
+              "order_index": 1,
+              "cycle_id": "example_cycle.csv#2",
+              "cycle": "2",
+              "v": 3.583961,
+              "height": 4.878928
+            }
+          ],
+          "drift_v": -0.019951,
+          "slope_v_per_cycle": -0.019951,
+          "slope_height_per_cycle": -0.018861
+        },
+        "tracks": [
+          {
+            "ref_v": 3.603912,
+            "matched_cycles": 2,
+            "points": [
+              {
+                "order_index": 0,
+                "cycle_id": "example_cycle.csv#1",
+                "cycle": "1",
+                "v": 3.603912,
+                "height": 4.897789
+              },
+              {
+                "order_index": 1,
+                "cycle_id": "example_cycle.csv#2",
+                "cycle": "2",
+                "v": 3.583961,
+                "height": 4.878928
+              }
+            ],
+            "drift_v": -0.019951,
+            "slope_v_per_cycle": -0.019951,
+            "slope_height_per_cycle": -0.018861
+          }
+        ]
+      }
+    }
+  },
+  "warnings": [],
+  "assumptions": [
+    "时间列按 --time-unit 换算为秒；电压单位 V、电流单位 A；电流正方向由 --positive 指定（默认充电为正）。",
+    "容量来源为 auto 时：存在容量列则用容量列（分支内累计电量的总变差，按 --capacity-unit 换算为 Ah），否则用电流梯形积分；容量为各连续分支段容量之和。",
+    "分支由工步列（--mode-col）判定；无工步列时按电流符号（或仅有容量列时按容量变化方向，容量不变的行沿用上一行分支、开头不变视为静置）判定；静置与未识别工步行不参与容量、能量与 dQ/dV。",
+    "dQ/dV 为分支内累计电荷 Q 对电压 V 的导数：先对 V、Q 做居中滑动平均（--smooth-window），再按电压分箱（--dv>0）后做中心差分（首尾单侧差分，|ΔV| 过小的点记为 null）；--dv 0 时直接在采样点上做中心差分。",
+    "峰检测要求局部极大、峰高 >= --peak-min-height 且突出度 >= --peak-min-prominence（默认 auto：取该分支曲线高度范围的 2%；显式传 0 关闭突出度过滤）。",
+    "循环顺序按输入文件顺序、文件内循环号数值升序编号；老化斜率按该顺序序号做普通最小二乘线性回归。",
+    "峰位跟踪以首个有峰的循环为参考峰，在后续循环中按最近电压且不超过 --match-tolerance-v 匹配。"
+  ],
+  "not_evaluated": [
+    "未评估温度修正、内阻/自放电、SOC 窗口、倍率影响与电化学机理归属；dQ/dV 仅为增量容量辅助特征分析，不替代电化学诊断。"
+  ],
+  "disclaimer": "本结果由确定性的增量容量（dQ/dV）数值方法生成，仅用于数据整理、趋势对比与峰位初筛；峰位与老化指标受材料体系、测试条件、平滑与分箱参数影响，不构成电化学机理诊断或寿命承诺。"
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "battery-dqdv.result.v1",
+  "disclaimer": "<script>alert('xss')</script> 截断的畸形 JSON",
+  "cycles": [
+    {
+      "id": "broken#1",
+      "source": "broken.csv",
+      "dqdv": {
+        "charge": {
+          "status": "ok",
+          "peaks": [{"v": 3.6, "height": 4.9}],
+          "curve": [{"v": 3.1, "dqdv": 1.0}, {"v": 3.6, "dqdv": 4.9

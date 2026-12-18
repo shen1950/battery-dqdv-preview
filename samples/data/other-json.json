@@ -1,0 +1,11 @@
+{
+  "name": "my-battery-experiment",
+  "description": "<img src=x onerror=alert(1)> 普通 JSON 配置，不是 battery-dqdv 结果",
+  "cell": {
+    "chemistry": "LFP",
+    "nominal_voltage_v": 3.2,
+    "capacity_ah": 2.5
+  },
+  "test_channels": [1, 2, 3],
+  "note": "此文件用于验证非本 schema 的普通 JSON 会进入友好降级页，且内嵌 HTML 被转义。"
+}
